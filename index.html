@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>My Photo Gallery</h1>
+    </header>
+
+    <div class="container">
+        <div class="image-preview">
+        </div>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img class="thumb" src="images/image1.jpg" alt="Beautiful Sunset" onmouseover="upDate(this)" onmouseleave="undo()">
+                <p class="description">Beautiful Sunset</p>
+            </div>
+            <div class="gallery-item">
+                <img class="thumb" src="images/image2.jpg" alt="Mountain View" onmouseover="upDate(this)" onmouseleave="undo()">
+                <p class="description">Mountain View</p>
+            </div>
+            <div class="gallery-item">
+                <img class="thumb" src="images/image3.jpg" alt="City Skyline" onmouseover="upDate(this)" onmouseleave="undo()">
+                <p class="description">City Skyline</p>
+            </div>
+            <!-- Add more gallery items here as you add images -->
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 My Photo Gallery. All rights reserved.</p>
+    </footer>
+
+    <script
